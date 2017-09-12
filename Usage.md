@@ -45,3 +45,16 @@ In addition to the parameter file, three keys are required:
 * _IDX_: The suffix (useful for multiple realizations).  
 
 3. Script files for the ctpu-crow server
+>#!/bin/bash
+>#$ -S /bin/bash
+>#$ -N test1024
+>#$ -cwd
+>#$ -o /home/toyokazu/projects/axion_grav/test/test1024.out
+>#$ -e /home/toyokazu/projects/axion_grav/test/test1024.err
+>#$ -l h_vmem=32.0G
+>#$ -V
+>#$ -pe mpich 240
+>#$ -q all.q@compute-*
+>
+>cd /home/toyokazu/projects/axion_grav
+>mpirun -n 240 -ppn 24 ./axion_3d test/test1024.ini -t 1. -b 32.
