@@ -9,10 +9,10 @@ The parameter file (default:_test/test.ini_) specifies the variety of parameters
 * _ss_: The seed for the random number generation used only for thermal initial condition. Leave it blank for loop configuration.  
 * _ngrid_: The number of grids in each locus. 
 * _n_chk_: The number of time slices for snapshot.
-* _n_id_: The number of identification of the defects. _n_id_ should not be larger than _n_chk_.
-* _n_mod_eps_:
-degrade_spec=0
-num_bin = 50
+* _n_id_: The number of time slices with identification of the defects. _n_id_ should not be larger than _n_chk_.
+* _n_mod_eps_: The modulo of time slices with spectral calculation in the those with the defects identification. The number of spectral calculation is given by _n_id_/_n_mod_eps_.  
+* _degrade_spec_: The degradation number of the resolution adopted in the calculation of gravitational waves. Use _degrade_spec_=0_ for no degradation.  
+* _num_bin_: 
 
 * __:
 * __:
