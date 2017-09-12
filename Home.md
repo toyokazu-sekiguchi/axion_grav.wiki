@@ -7,3 +7,4 @@ The code implements the MPI parallelization on the computer clusters with distri
 
 # Resources
 * [Installation](https://github.com/toyokazu-sekiguchi/axion_grav/wiki/Installation)
+* [Usage](https://github.com/toyokazu-sekiguchi/axion_grav/wiki/Usage)
