@@ -1,0 +1,26 @@
+0. To install the code following one needs the following softwares/libraries.
+* Intel fortran compiler
+* Intel Math Kernel Library (MKL)
+* MPI fortran compiler
+
+In addition, FFTW is required for Fourier transformation. There are two options:
+* Installing FFTW3 library.
+* Setup the wrapper routine for FFTW3 in MKL. See https://software.intel.com/en-us/mkl-developer-reference-c-fftw3-interface-to-intel-math-kernel-library .
+
+1. Edit the Makefile  
+There are several macros that should be set appropriately:
+* _DIM_  
+The dimension of the simulation. In 3d simulation, _DIM=3_ should be used.
+* _USETMP_  
+If _USETMP=0_, at runtime code creates temporal output files with random names in the directory specified by the environmental variable $TMP. However, some clusters (including ctpu-crow) not accept $TMP. In that case, one needs to set _USETMP=1_, which will create the output files with an extension .tmp_. 
+* _BUILD_  
+This specifies the use of MPI. Only _BUILD ?= MPI_ is accepted.
+* _F90C_, _MPIF90C_  
+One need to specify the fortran and MPI fortran compilers (e.g. _F90C=ifort_ and _MPIF90C=mpiifort_).
+* _FFTWL_  
+Path for the FFTW3 libraries. If the MKL FFTW interface is available, _FFTWL= -L./fftw3x_cdft -lfftw3x_cdft_ilp64_ should work.
+* _INCLUDE_ 
+You need to include the path to the FFTW header files. If the MKL FFTW interface is available, _INCLUDE= -I$(MKLROOT)/include/fftw_ works.
+
+2. Do make
+This will create the **axion_3d** 
