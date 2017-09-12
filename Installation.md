@@ -23,4 +23,4 @@ Path for the FFTW3 libraries. If the MKL FFTW interface is available, _FFTWL= -L
 You need to include the path to the FFTW header files. If the MKL FFTW interface is available, _INCLUDE= -I$(MKLROOT)/include/fftw_ works.
 
 2. Do make
-This will create the **axion_3d** 
+This will create the executable file **axion_3d** in the parent directory of **src/**.
