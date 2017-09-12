@@ -7,7 +7,7 @@ The parameter file (default:_test/test.ini_) specifies the variety of parameters
   * _rootname_: The rootname for the simulation run.
   * _tmpdir_: The directory where snapshot files are written. Leave it blank since this has only obsolete functionality.
   * _ss_: The seed for the random number generation used only for thermal initial condition. Leave it blank for loop configuration.  
-  * _ngrid_: The number of grids in each locus. 
+  * _ngrid_: The number of grids in each locus. On ctpu-crow, the maximum is 512.
   * _n_chk_: The number of time slices for snapshot.
   * _n_id_: The number of time slices with identification of the defects. _n_id_ should not be larger than _n_chk_.
   * _n_mod_eps_: The modulo of time slices with spectral calculation in the those with the defects identification. The number of spectral calculation is given by _n_id_/_n_mod_eps_.  
@@ -57,4 +57,4 @@ In addition to the parameter file, three keys are required:
 >#$ -q all.q@compute-*  
 >  
 >cd /home/toyokazu/projects/axion_grav  
->mpirun -n 240 -ppn 24 ./axion_3d test/test1024.ini -t 1. -b 32.  
+>mpirun -n 240 -ppn 24 ./axion_3d test/test.ini -t 1. -b 32.  
