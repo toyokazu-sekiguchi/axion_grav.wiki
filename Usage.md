@@ -12,9 +12,12 @@ The parameter file (default:_test/test.ini_) specifies the variety of parameters
   * _n_id_: The number of time slices with identification of the defects. _n_id_ should not be larger than _n_chk_.
   * _n_mod_eps_: The modulo of time slices with spectral calculation in the those with the defects identification. The number of spectral calculation is given by _n_id_/_n_mod_eps_.  
   * _degrade_spec_: The degradation number of the resolution adopted in the calculation of gravitational waves. Use _degrade_spec_=0_ for no degradation.  
-  * _num_bin_: 
-  * __:
-  * __:
+  * _num_bin_: The number of bins in the spectrum.
+  * _dry_run_: If _dry_run_=T_, the code quits before entering the simulation part. This is useful to validate the parameters. For normal run, use _dry_run_=F_.
+  * _initial_loop_: If _initial_loop=T_, a single-loop configuration is adopted. If _initial_loop=F_, thermal initial condition at the PQ phase transition is adopted.
+  * _loop_radius_: The ratio of the loop radius to the simulation box. This should be smaller than 0.5.
+  * _loop_velocity_: The initial rotational velocity of the loop in units of the speed of light.
+  * _loop_velocity_in_: The initial inward velocity of the loop in units of the speed of light.
 
 2. Execution  
 Basic usage is 
