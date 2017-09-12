@@ -18,10 +18,27 @@ The parameter file (default:_test/test.ini_) specifies the variety of parameters
   * _loop_radius_: The ratio of the loop radius to the simulation box. This should be smaller than 0.5.
   * _loop_velocity_: The initial rotational velocity of the loop in units of the speed of light.
   * _loop_velocity_in_: The initial inward velocity of the loop in units of the speed of light.
+  * _id_strings_: If _id_strings=T_, string positions are identified in the simulation box.
+  * _group_strings_: If _group_string=T_, string positions are grouped based on the friends-of-friends algorithm. Set it to _F_ for the loop configuration.
+ * _out_strings_: If _T_, the code outputs identified string positions.
+ * _id_walls_: If _id_walls=T_, wall positions are identified. It's still buggy and set it to _F_.
+ * _group_walls_: If _group_string=T_, wall positions are grouped. Set it to _F_ for the loop configuration.
+ * _out_walls_: If _T_, the code outputs identified wall positions. Set it to _F_.
+ * _grav_spec_: If _grav_spec=T_, the gravitational wave spectrum is calculated.
+ * _spec_est_: If _spec_est=T_, axion radiation spectrum is calculated. (This may be buggy for the loop config.)
+ * _sigma_: The ratio of Peccei-Quinn energy scale to the reduced Planck mass. This determines the string tension.
+ * _lambda_: The quartic self-coupling of the PQ scalar. 
+ * _g_rel_: The relativistic degrees of freedom. This affects the Hubble expansion rate.
+ * _kappa_: The ratio of QCD scale to the PQ scale. This determines the wall tension.
+ * _tau_ini_: The initial conformal time in units of the conformal Hubble time at the PQ Phase transition.
+ * _tau_fin_: The final conformal time in units of the conformal Hubble time at the PQ Phase transition.
+ * _eps_dtau_: The ratio of the time step in units of lattice spacing divided by 2pi. This should be less than 1 to satisfy the CFL condition for the numerical stability.
+ * _boxsize_: The ratio of size of the comoving simulation box to the conformal time at the final time. This should be larger than the half of _tau_fin-tau_ini_ in order to avoid unphysical boundary effects.
 
 2. Execution  
 Basic usage is as follows:
 > ./axion_3d test/test.ini -b _MEMORY_ -t _TIME_ -n _IDX_  
+
 In addition to the parameter file, three keys are required:
 * _MEMORY_: The available memory per task.  
 * _TIME_: The available wall time for single run.  
