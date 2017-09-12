@@ -20,9 +20,8 @@ The parameter file (default:_test/test.ini_) specifies the variety of parameters
   * _loop_velocity_in_: The initial inward velocity of the loop in units of the speed of light.
 
 2. Execution  
-Basic usage is 
+Basic usage is as follows:
 > ./axion_3d test/test.ini -b _MEMORY_ -t _TIME_ -n _IDX_  
-
 In addition to the parameter file, three keys are required:
 * _MEMORY_: The available memory per task.  
 * _TIME_: The available wall time for single run.  
