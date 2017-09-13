@@ -10,7 +10,7 @@ Note that output files names are in the following format:
 
 # $$$_string\_%%%.dat  
 These files are created when _id_strings=T_ and _output_strings=T_ are used in the parameter file. They contain the following information associated with the string position identified in the simulation box:
-* Position (_x_,_y_,_z_)
+* Position in the lattice units (_x_,_y_,_z_)
 * Velocity (_v_x_,_v_y_,v_z_)
 * Direction (_n_x_,_n_y_,n_z_)
 * Goodness of fit in identification (_chi2_)
@@ -24,14 +24,14 @@ Note that local and global IDs are available only when _grouping_strings=T_ is u
 
 # $$$_gravspec\_%%%.dat  
 These files are created when _grav_spec=T_ is used in the parameter file. They contain the following information associated with the gravitational wave spectrum:
-* Conformal time (_t_) 
-* Comoving momentum (_q_)
-* Frequency at present (_f_)
-* Power spectrum of gravitational waves (_P_GW_)
+* Conformal time in $\tau_c$ (_t_) 
+* Comoving momentum in $\tau_c^{-1}$ (_q_)
+* Frequency at present in Hz (_f_)
+* Power spectrum of gravitational waves (_Omega_GW_)
 * Number of sampled Fourier modes in each momentum bin (_N_samples_)
 
 Each column appears like
-> _time_  _q_  _f_  _P_GW_  _N_samples_
+> _time_  _q_  _f_  _Omega_GW_  _N_samples_
 
 # $$$\_mask\_%%%-@@@.dat  
 These files are created when _spec_est=T_ is used in the parameter file. They contain the grids in the vicinity of the strings identified, which are masked in the calculation of the axion radiation spectrum. At this moment, output of different tasks are not combined and each of these are indicated by @@@.
@@ -42,8 +42,8 @@ These files are created when _spec_est=T_ is used in the parameter file. They co
 # $$$\_covariance\_%%%.dat  
 These files are created when _spec_est=T_ is used in the parameter file. They contain the following information of the axion radiation spectrum:
 * Comoving momentum in units of $\tau_c^{-1}$ (_q_)  
-* Power spectrum of axion radiation reconstructed by the pseudo power spectrum estimator (_P_rec_)  
-* Raw power spectrum with mask (_P_raw_)  
+* Energy spectrum of axion radiation reconstructed by the pseudo power spectrum estimator $\tau_c^{-3}$ (_P_rec_)  
+* Energy power spectrum with mask $\tau_c^{-3}$ (_P_raw_)  
 * Number of sampled Fourier modes in each momentum bin (_N_samples_)  
 
 in the form of
