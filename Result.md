@@ -1,4 +1,4 @@
-In this page, the relevant output files for the simulation with the loop configuration is described. Note that following description applies only for _DIM=3_.
+In this page, the relevant output files for the simulation with the loop configuration are described. Note that following description applies only for _DIM=3_.
 
 # Rules of file names
 Output files names are in the following format:
