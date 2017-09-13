@@ -5,10 +5,10 @@ The code may create snapshot files for restart runs. The files can be even large
 
 ### Edit the parameter files
 The parameter file (default:_test/test.ini_) specifies the variety of parameters for the simulation. The role of the keys inside are as follows:
-  * _rootdir_: The directory where all the output files are written.
-  * _rootname_: The rootname for the simulation run.
-  * _tmpdir_: The directory where snapshot files are written. Leave it blank since this has only obsolete functionality.
-  * _ss_: The seed for the random number generation used only for thermal initial condition. If blank, seed is set by the system clock. Leave it blank for loop configuration.  
+  * _rootdir_: Directory where all the output files are written.
+  * _rootname_: Rootname for the simulation run.
+  * _tmpdir_: Directory where snapshot files are written. Leave it blank since this has only obsolete functionality.
+  * _ss_: Seed for the random number generation used only for thermal initial condition. If blank, seed is set by the system clock. Leave it blank for loop configuration.  
   * _ngrid_: The number of grids in each locus. On ctpu-crow, the maximum is 512.
   * _n_chk_: The number of time slices for snapshot.
   * _n_id_: The number of time slices with identification of the defects. _n_id_ should not be larger than _n_chk_.
