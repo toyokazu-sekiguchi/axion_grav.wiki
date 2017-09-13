@@ -33,6 +33,18 @@ These files are created when _grav_spec=T_ is used in the parameter file. They c
 Each column appears like
 > _time_  _q_  _f_  _P_GW_  _N_samples_
 
-# $$$\_mask\_%%%-@@@.dat
+# $$$\_mask\_%%%-@@@.dat  
 These files are created when _spec_est=T_ is used in the parameter file. They contain the grids in the vicinity of the strings identified, which are masked in the calculation of the axion radiation spectrum. At this moment, output of different tasks are not combined and each of these are indicated by @@@.
 
+# $$$\_covariance\_%%%.dat  
+These files are created when _spec_est=T_ is used in the parameter file. They contain the covariance matrix between the momentum bins of the axion radiation spectrum. 
+
+# $$$\_covariance\_%%%.dat  
+These files are created when _spec_est=T_ is used in the parameter file. They contain the following information of the axion radiation spectrum:
+* Comoving momentum in units of $\tau_c^{-1}$ (_q_)  
+* Power spectrum of axion radiation reconstructed by the pseudo power spectrum estimator (_P_rec_)  
+* Raw power spectrum with mask (_P_raw_)  
+* Number of sampled Fourier modes in each momentum bin (_N_samples_)  
+
+in the form of
+> _q_  _P_rec_  _P_raw_  _N_samples_
