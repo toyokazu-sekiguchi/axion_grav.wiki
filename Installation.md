@@ -1,7 +1,7 @@
 This page describes the installation procedure of the ***axion_grav***.
 
-### Required softwares/libraries
-***axion_grav*** requires the following 
+### Prerequisite 
+***axion_grav*** requires the following softwares/libraries:
 * Intel fortran compiler
 * Intel Math Kernel Library (MKL)
 * MPI fortran compiler
