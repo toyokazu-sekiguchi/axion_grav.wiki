@@ -98,4 +98,4 @@ In addition to the parameter file, three keys are required:
 >cd /home/USER/axion_grav  
 >mpirun -n 240 -ppn 24 ./axion_3d test/test.ini -t 1. -b 32.  
 
-This script uses 240 cores which are distributed over 10 nodes.
+The job will use 240 cores which are distributed over 10 nodes.
