@@ -21,9 +21,9 @@ This specifies the use of MPI. Only _BUILD ?= MPI_ is accepted.
 * _F90C_, _MPIF90C_  
 One need to specify the fortran and MPI fortran compilers (e.g. _F90C=ifort_ and _MPIF90C=mpiifort_).
 * _FFTWL_  
-Path for the FFTW3 libraries. If the MKL FFTW interface is available, _FFTWL= -L./fftw3x_cdft -lfftw3x_cdft_ilp64_ should work.
+Path for the FFTW3 libraries. If the MKL FFTW3 interface is available, _FFTWL= -L./fftw3x_cdft -lfftw3x_cdft_ilp64_ should work.
 * _INCLUDE_  
-You need to include the path to the FFTW header files. If the MKL FFTW interface is available, _INCLUDE= -I$(MKLROOT)/include/fftw_ works.
+You need to include the path to the FFTW3 header files. If the MKL FFTW interface is available, _INCLUDE= -I$(MKLROOT)/include/fftw_ works.
 
 ### Do make
 This will create the executable file **axion_3d** in the parent directory of **src/**.
