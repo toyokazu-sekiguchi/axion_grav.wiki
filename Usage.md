@@ -35,6 +35,45 @@ The parameter file (default:_test/test.ini_) specifies the variety of parameters
  * _eps_dtau_: The ratio of the time step in units of lattice spacing divided by 2pi. This should be less than 1 to satisfy the CFL condition for the numerical stability.
  * _boxsize_: The ratio of size of the comoving simulation box to the conformal time at the final time. This should be larger than the half of _tau_fin-tau_ini_ in order to avoid unphysical boundary effects.
 
+For the loop configuration, an example is as follows: 
+>rootdir = test/  
+>rootname = test512  
+>tmpdir =   
+>ss =   
+>  
+>ngrid = 512  
+>n_chk = 100  
+>n_id = 100  
+>n_mod_eps = 5  
+>degrade_spec=0  
+>num_bin = 50  
+>  
+>dry_run = F  
+>  
+>initial_loop = T  
+>loop_radius = .25  
+>loop_velocity = .0  
+>loop_velocity_in = .0  
+>  
+>id_strings = T  
+>group_strings = F  
+>out_strings = T  
+>id_walls = F  
+>group_walls = F  
+>out_walls = F  
+>spec_est = T  
+>grav_spec = T  
+>  
+>sigma = .005  
+>lambda = 0.08  
+>g_rel = 1000.  
+>kappa = .5  
+>  
+>tau_ini = 10.  
+>tau_fin = 10.025  
+>eps_dtau = .75  
+>boxsize = .025  
+
 2. Execution  
 Basic usage is as follows:
 > ./axion_3d test/test.ini -b _MEMORY_ -t _TIME_ -n _IDX_  
