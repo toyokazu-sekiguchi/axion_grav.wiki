@@ -3,7 +3,10 @@ Following output files are created. Following description applies for _DIM=3_.
 Note that output files names are in the following format:
 > _rootdir/rootname\_key\_%%%.dat_  
 
-_rootdir_ and _rootname_ are the keys specified in the parameter file. _key_ indicates the subject of the output variables, and %%% indicates the time slice. There are a variety of _key_s which will be described in the following.
+* _rootdir_, _rootname_: The keys specified in the parameter file. 
+* _key_: The subject of the output variables as listed below.
+* %%%: The index of the time slice. 
+
 
 # _string\_%%%.dat  
 These files exist only when _id_strings=T_ and _output_strings=T_ are specified in the parameter file. They contain 
