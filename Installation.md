@@ -22,7 +22,7 @@ This specifies the use of MPI. Only _BUILD ?= MPI_ is accepted.
 One need to specify the fortran and MPI fortran compilers (e.g. _F90C=ifort_ and _MPIF90C=mpiifort_).
 * _FFTWL_  
 Path for the FFTW3 libraries. If the MKL FFTW interface is available, _FFTWL= -L./fftw3x_cdft -lfftw3x_cdft_ilp64_ should work.
-* _INCLUDE_ 
+* _INCLUDE_  
 You need to include the path to the FFTW header files. If the MKL FFTW interface is available, _INCLUDE= -I$(MKLROOT)/include/fftw_ works.
 
 ### Do make
