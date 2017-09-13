@@ -1,9 +1,9 @@
-Following output files are created. Following description applies for _DIM=3_.
+In this page, the relevant output files for the simulation with the loop configuration is described. Note that following description applies only for _DIM=3_.
 
-Note that output files names are in the following format:
+# Rules of file names
+Output files names are in the following format:
 > _rootdir/rootname\_key\_%%%.dat_  
-
-* _rootdir_, _rootname_: The keys specified in the parameter file. They are collectively represented by $$$ in the following
+* _rootdir_, _rootname_: The keys specified in the parameter file. They are collectively represented by $$$ in the following.
 * _key_: The subject of the output variables as listed below.
 * %%%: The index of the time slice. 
 
