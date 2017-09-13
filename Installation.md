@@ -1,13 +1,16 @@
-0. To install the code following one needs the following softwares/libraries.
+This page describes the installation procedure of the ***axion_grav***.
+
+### Required softwares/libraries
+***axion_grav*** requires the following 
 * Intel fortran compiler
 * Intel Math Kernel Library (MKL)
 * MPI fortran compiler
 
 In addition, FFTW is required for Fourier transformation. There are two options:
-* Installing FFTW3 library.
-* Setup the wrapper routine for FFTW3 in MKL. See https://software.intel.com/en-us/mkl-developer-reference-c-fftw3-interface-to-intel-math-kernel-library .
+* Install the FFTW3 library.
+* Build the wrapper interface of FFTW3 in MKL. See https://software.intel.com/en-us/mkl-developer-reference-c-fftw3-interface-to-intel-math-kernel-library .
 
-1. Edit the Makefile  
+### Edit the Makefile  
 There are several macros that should be set appropriately:
 * _DIM_  
 The dimension of the simulation. In 3d simulation, _DIM=3_ should be used.
@@ -22,5 +25,5 @@ Path for the FFTW3 libraries. If the MKL FFTW interface is available, _FFTWL= -L
 * _INCLUDE_ 
 You need to include the path to the FFTW header files. If the MKL FFTW interface is available, _INCLUDE= -I$(MKLROOT)/include/fftw_ works.
 
-2. Do make
+### Do make
 This will create the executable file **axion_3d** in the parent directory of **src/**.
