@@ -48,12 +48,10 @@ defect\_2d.f90 is the correspondence to defect\_3d.f90 in 2-dim simulations. Gro
 
 ### spectrum.f90
 This module contains subroutines for the estimation of the energy spectrum of axion radiation. They perform  
-* Preprocessing for the pseudo power spectrum estimation (e.g. making look-up table for the kernel used in the mask deconvolution)
+* Preprocessing for the pseudo power spectrum estimation (e.g. making the look-up table for the kernel used in the mask deconvolution)
 * Reading masked grids from $$$_mask_%%%-@@@.dat created in defect\_3d.f90
 * Estimating the energy spectrum using the pseudo power spectrum estimator
 * Outputting.
-
-
 
 ### grav_waves.f90
 This module contains subroutines used in calculation of the gravitational wave spectrum.
