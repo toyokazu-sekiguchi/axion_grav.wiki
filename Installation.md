@@ -28,4 +28,5 @@ You need to include the path to the FFTW3 header files. If the MKL FFTW interfac
 ### Do make
 > make clean  
 > make  
+
 This will create the executable file **axion_3d** in the parent directory of **src/**.
