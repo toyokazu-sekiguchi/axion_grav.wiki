@@ -41,9 +41,9 @@ These files are created when _spec_est=T_ is used in the parameter file. They co
 
 # $$$\_covariance\_%%%.dat  
 These files are created when _spec_est=T_ is used in the parameter file. They contain the following information of the axion radiation spectrum:
-* Comoving momentum in units of $\tau_c^{-1}$ (_q_)  
-* Energy spectrum of axion radiation reconstructed by the pseudo power spectrum estimator $\tau_c^{-3}$ (_P_rec_)  
-* Energy power spectrum with mask $\tau_c^{-3}$ (_P_raw_)  
+* Comoving momentum in $\tau_c^{-1}$ (_q_)  
+* Energy spectrum of axion radiation reconstructed by the pseudo power spectrum estimator in $\tau_c^{-3}$ (_P_rec_)  
+* Energy power spectrum with mask in $\tau_c^{-3}$ (_P_raw_)  
 * Number of sampled Fourier modes in each momentum bin (_N_samples_)  
 
 in the form of
