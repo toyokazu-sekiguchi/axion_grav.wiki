@@ -10,14 +10,15 @@ Note that output files names are in the following format:
 
 # _string\_%%%.dat  
 These files exist only when _id_strings=T_ and _output_strings=T_ are specified in the parameter file. They contain 
-* the position (x,y,z)
-* velocity (v_x,v_y,v_z)
-* direction (n_x,n_y,n_z)
-* goodness of fit in identification (chi2)
-* local group ID (ID_loc)
-* global group ID (ID_glo)
+* the position (_x_,_y_,_z_)
+* velocity (_v_x_,_v_y_,v_z_)
+* direction (_n_x_,_n_y_,n_z_)
+* goodness of fit in identification (_chi2_)
+* local group ID (_ID_loc_)
+* global group ID (_ID_glo_)
 of the string points identified in the simulation box. The column format is as follows:
-> x y z v_x v_y v_z n_x n_y n_z chi2 ID_loc ID_glob
+> _x_ _y_ _z_ _v_x_ _v_y_ _v_z_ _n_x_ _n_y_ _n_z_ _chi2_ _ID_loc_ _ID_glob_
+
 Note that local and global IDs are available only when _grouping_strings=T_ is used in the parameter file.
 
 # _gravspec\_%%%.dat  
