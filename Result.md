@@ -33,6 +33,6 @@ These files are created when _grav_spec=T_ is used in the parameter file. They c
 Each column appears like
 > _time_  _q_  _f_  _P_GW_  _N_samples_
 
-# $$$_mask_%%%-@@@.dat
+# $$$\_mask\_%%%-@@@.dat
 These files are created when _spec_est=T_ is used in the parameter file. They contain the grids in the vicinity of the strings identified, which are masked in the calculation of the axion radiation spectrum. At this moment, output of different tasks are not combined and each of these are indicated by @@@.
 
