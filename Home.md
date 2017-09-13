@@ -4,7 +4,7 @@ Welcome to the **axion_grav** wiki!
 * Lattice simulations of the axion topological defects  
 * Computation of the gravitational wave spectrum from them  
 
-The code implements the MPI parallelization on the computer clusters with distributed memory systems. When you use the code, please cite the following papers:
+The code implements the MPI-OpenMP hybrid parallelization on the computer clusters with distributed memory systems. When you use the code, please cite the following papers:
 * [T. Hiramatsu, M. Kawasaki, T. Sekiguchi, M. Yamaguchi and J. Yokoyama, ``Improved estimation of radiated axions from cosmological axionic strings,'' Phys. Rev. D **83**, 123531 (2011)](http://inspirehep.net/record/882883)  
 * [T. Hiramatsu, M. Kawasaki, K. Saikawa and T. Sekiguchi, ``Axion cosmology with long-lived domain walls,''
   JCAP **1301**, 001 (2013)](http://inspirehep.net/record/1122504)  
