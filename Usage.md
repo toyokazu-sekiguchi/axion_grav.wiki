@@ -83,17 +83,19 @@ In addition to the parameter file, three keys are required:
 * _TIME_: The available wall time for single run.  
 * _IDX_: The suffix (useful for multiple realizations).  
 
-3. Script files for the ctpu-crow server
+3. For computer clusters where the Sun Grid Engine is available (e.g. ctpu-crow), a typical batch script for job submission is as follows:
 >#!/bin/bash  
 >#$ -S /bin/bash  
->#$ -N test1024  
+>#$ -N test 
 >#$ -cwd  
->#$ -o /home/toyokazu/projects/axion_grav/test/test1024.out  
->#$ -e /home/toyokazu/projects/axion_grav/test/test1024.err  
+>#$ -o /home/USER/axion_grav/test/test.out  
+>#$ -e /home/USER/axion_grav/test/test.err  
 >#$ -l h_vmem=32.0G  
 >#$ -V  
 >#$ -pe mpich 240  
 >#$ -q all.q@compute-*  
 >  
->cd /home/toyokazu/projects/axion_grav  
+>cd /home/USER/axion_grav  
 >mpirun -n 240 -ppn 24 ./axion_3d test/test.ini -t 1. -b 32.  
+
+This script uses 240 cores which are distributed over 10 nodes.
