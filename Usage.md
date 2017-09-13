@@ -80,10 +80,10 @@ For the loop configuration, an example is as follows:
 Basic usage is as follows:
 > ./axion_3d test/test.ini -b _MEMORY_ -t _TIME_ -n _IDX_  
 
-In addition to the parameter file, three keys are required:
-* _MEMORY_: The available memory per task.  
-* _TIME_: The available wall time for single run.  
-* _IDX_: The suffix (useful for multiple realizations).  
+In addition to the parameter file, three keys are specified:
+* -b _MEMORY_: The available memory per task.  
+* -t _TIME_: The available wall time for single run.  
+* -n _IDX_: The suffix (optional; useful for multiple realizations).  
 
 ### Batch job script  
 For computer clusters where the Sun Grid Engine is available (e.g. ctpu-crow), a typical batch script for job submission is as follows:
